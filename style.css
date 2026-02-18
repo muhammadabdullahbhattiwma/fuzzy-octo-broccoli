@@ -1,0 +1,337 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+}
+
+.layout {
+    display: flex;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background: #1f6ed4;
+    color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 20px 0;
+    .sidebar {
+    width: 260px;
+    height: 100vh;          /* full screen height */
+    background: #1f5fbf;    /* tumhara blue color */
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    overflow-y: auto;       /* 👈 IMPORTANT */
+}
+
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo img {
+    width: 150px;
+}
+
+.menu {
+    list-style: none;
+}
+
+.menu li {
+    margin: 5px 0;
+}
+
+.menu li a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.menu li img {
+    width: 18px;
+}
+
+.menu li.active,
+.menu li:hover {
+    background: rgba(255,255,255,0.15);
+    border-left: 4px solid white;
+}
+
+/* MAIN */
+
+.main {
+    margin-left: 260px;
+    padding: 30px 40px;
+    width: 100%;
+}
+
+/* TOP BAR */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-icons img {
+    width: 24px;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+/* STEPPER */
+
+.stepper {
+    display: flex;
+    align-items: center;
+    margin: 30px 0;
+    gap: 20px;
+}
+
+.step {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid #1f6ed4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #1f6ed4;
+    background: white;
+}
+
+.step.active {
+    background: #1f6ed4;
+    color: white;
+}
+
+.line {
+    height: 2px;
+    width: 80px;
+    background: #1f6ed4;
+}
+
+/* BUTTONS */
+
+.top-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+.primary {
+    background: #1f6ed4;
+    color: white;
+}
+
+.outline {
+    background: white;
+    border: 2px solid #1f6ed4;
+    color: #1f6ed4;
+}
+
+/* FORM GRID */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.card label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 8px;
+    margin-top: 15px;
+}
+
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.upload-box {
+    border: 2px dashed #ccc;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: #888;
+}
+
+/* SKILLS */
+
+.skills {
+    margin-top: 15px;
+}
+
+.skills span {
+    display: inline-block;
+    border: 1px solid #1f6ed4;
+    color: #1f6ed4;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin: 5px;
+}
+
+/* BOTTOM BUTTONS */
+
+.bottom-buttons {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.bottom-buttons button {
+    margin: 0 10px;
+}
+
+.sidebar {
+    width: 260px;
+    height: 100vh;          /* full screen height */
+    background: #1f5fbf;    /* tumhara blue color */
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    overflow-y: auto;       /* 👈 IMPORTANT */
+}
+
+
+.upload-wrapper {
+    margin-top: 25px;
+}
+
+.upload-wrapper h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 18px;
+    color: #222;
+}
+
+.upload-card {
+    width: 100%;
+    height: 260px;
+
+    background: #ffffff;
+    border-radius: 16px;
+    border: 2px dashed #d6d6d6;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.upload-card:hover {
+    border-color: #1f5fbf;
+    background: #f4f8ff;
+}
+
+.upload-img {
+    width: 85px;
+    margin-bottom: 18px;
+    margin-left: 150px;
+    margin-top: 70px;
+}
+
+.upload-card p {
+    font-size: 16px;
+    color: #666;
+    margin: 0;
+}
+.upload-text{
+    position: relative;
+    left: 110px;
+    margin-left: 150px;
+
+}
+
+.stepper {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    margin: 30px 0;
+}
+
+.step {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 2px solid #1f5fbf;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 18px;
+    color: #1f5fbf;
+    background: white;
+}
+
+.step.active {
+    margin-left: 30px;
+    background: #1f5fbf;
+    color: white;
+}
+
+.step-arrow {
+    width: 70px;   /* arrow size control here */
+    height: auto;
+}
+.step-arrow {
+    width: 150px;  /* increase/decrease */
+}
+.step-arrow {
+    margin-top: 2px;
+}
+.step-arrow2{
+    visibility: hidden;
+}
+.step2{
+    margin-left: -10px;
+}
+.step3{
+    margin-left: 20px; 
+}

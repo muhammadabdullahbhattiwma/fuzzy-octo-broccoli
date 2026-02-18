@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CV Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <img src="assets/hero.svg">
+        </div>
+
+<ul class="menu">
+
+    <li>
+        <a href="#">
+            <img src="assets/dashbord.svg">
+            <span>Dashboard</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="#">
+            <img src="assets/user.svg">
+            <span>My Profile</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="#">
+            <img src="assets/user.svg">
+            <span>Users</span>
+        </a>
+    </li>
+
+    <li class="active">
+        <a href="#">
+            <img src="assets/jobs.svg">
+            <span>Jobs</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="#">
+            <img src="assets/marketing.svg">
+            <span>Marketing</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="#">
+            <img src="assets/partner-management.svg">
+            <span>Partner Management</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="#">
+            <img src="assets/article.svg">
+            <span>Articles</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="#">
+            <img src="assets/Rss-feed.svg">
+            <span>RSS Feed</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="#">
+            <img src="assets/Setting.svg">
+            <span>Settings</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="#">
+            <img src="assets/Route.svg">
+            <span>Route</span>
+        </a>
+    </li>
+
+    <!-- NEW ADDED ITEMS -->
+
+    <li>
+        <a href="#">
+            <img src="assets/contact-us.svg">
+            <span>Contact Us</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="#">
+            <img src="assets/subscribers.svg">
+            <span>Subscribers</span>
+        </a>
+    </li>
+
+    <li>
+        <a href="#">
+            <img src="assets/Logout.svg">
+            <span>Logout</span>
+        </a>
+    </li>
+
+</ul>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <!-- TOP BAR -->
+        <div class="topbar">
+            <h2>CV Analyzer</h2>
+
+            <div class="top-icons">
+                <img src="assets/bell-icon.svg">
+                <img src="assets/man 1.svg">
+            </div>
+        </div>
+
+        <!-- STEPPER -->
+<div class="stepper">
+
+    <div class="step active">1</div>
+
+    <img src="assets/Arrow 2.svg" class="step-arrow">
+
+    <div class="step step2">2</div>
+
+    <img src="assets/Arrow 2.svg" class="step-arrow2">
+
+    <div class="step step3">3</div>
+
+</div>
+
+
+        <!-- BUTTONS -->
+        <div class="top-buttons">
+            <button class="primary">Select Job Post</button>
+            <button class="outline">Analyzer</button>
+            <button class="outline">Ranked Resume</button>
+        </div>
+
+        <!-- FORM SECTION -->
+        <div class="form-grid">
+
+            <div class="card">
+                <label>Select Job *</label>
+                <select>
+                    <option>Select Job Post...</option>
+                </select>
+
+<div class="upload-wrapper">
+
+    <h3>Upload Resume</h3>
+
+    <label class="upload-card" for="resumeInput">
+
+        <img src="assets/Upload.svg" class="upload-img" alt="upload">
+
+        <p class="upload-text">Click And Upload Files</p>
+
+        <input type="file" id="resumeInput" hidden>
+
+    </label>
+
+</div>
+
+
+
+            </div>
+
+            <div class="card">
+                <label>Job Requirements *</label>
+                <textarea rows="6"></textarea>
+
+                <label>Skills *</label>
+                <div class="skills">
+                    <span>User Research</span>
+                    <span>Wireframing</span>
+                    <span>Digital Art</span>
+                    <span>Responsive Design</span>
+                    <span>Print Design</span>
+                    <span>Logo Design</span>
+                    <span>Branding</span>
+                    <span>Illustration</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- BOTTOM BUTTONS -->
+        <div class="bottom-buttons">
+            <button class="primary">Save</button>
+            <button class="primary">Next</button>
+        </div>
+
+    </main>
+
+</div>
+<script src="./script.js"></script>
+</body>
+</html>
